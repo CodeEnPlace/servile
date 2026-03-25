@@ -24,7 +24,7 @@ clap = { version = "4", features = ["derive"] }
 http-body-util = "0.1"
 notify = "7"
 notify-debouncer-full = "0.4"
-tokio = { version = "1", features = ["full"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "sync", "time", "signal"] }
 tower = { version = "0.5", features = ["util"] }
 tower-http = { version = "0.6", features = ["fs"] }
 tower-service = "0.3"

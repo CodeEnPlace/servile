@@ -11,16 +11,16 @@ cargo install servile
 ## Usage
 
 ```
-servile --dir ./site --port 3000
+servile ./site --port 3000
 ```
 
 ### Options
 
-| Flag | Default | Description |
-|------|---------|-------------|
+| Argument | Default | Description |
+|----------|---------|-------------|
+| `[dir]` | `.` | Directory to serve |
 | `--host` | `127.0.0.1` | Bind address |
 | `--port` | `8080` | Port |
-| `--dir` | `.` | Directory to serve |
 | `--debounce` | `200` | File watch debounce (ms) |
 
 ## Live Reload

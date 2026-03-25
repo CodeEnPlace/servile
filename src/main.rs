@@ -10,7 +10,7 @@ pub struct Config {
     #[arg(long, default_value_t = 8080)]
     pub port: u16,
 
-    #[arg(long, default_value = ".")]
+    #[arg(default_value = ".")]
     pub dir: PathBuf,
 
     #[arg(long, default_value_t = 200)]
@@ -52,8 +52,8 @@ mod tests {
             "servile",
             "--host", "0.0.0.0",
             "--port", "3000",
-            "--dir", "/tmp/site",
             "--debounce", "500",
+            "/tmp/site",
         ]);
         assert_eq!(config.host, "0.0.0.0");
         assert_eq!(config.port, 3000);

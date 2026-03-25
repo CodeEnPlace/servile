@@ -1,7 +1,22 @@
 [package]
 name = "servile-cli"
-version = "0.0.0"
+version = "0.1.0"
 edition = "2024"
+rust-version = "1.85"
+description = "Static file server with live-reload"
+license = "MIT"
+repository = "https://github.com/CodeEnPlace/servile"
+authors = ["Freddie Ridell <contact@freddieridell.com>"]
+keywords = ["http", "server", "static", "live-reload", "cli"]
+categories = ["command-line-utilities", "web-programming::http-server"]
+
+[[bin]]
+name = "servile"
+path = "src/main.rs"
+
+[lib]
+name = "servile_cli"
+path = "src/lib.rs"
 
 [dependencies]
 axum = "0.8"
